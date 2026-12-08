@@ -1,0 +1,7 @@
+﻿PolyHaven CC0 1.0 Universal Assets (Public Domain)
+Source: https://polyhaven.com/
+Assets used in Stage 5 (compressed 1K/512 for Meta Quest 2 URP):
+- pine_tree_01 (bark_diff, bark_nor_gl, twig_diff + twig_alpha) -> https://polyhaven.com/a/pine_tree_01
+- fir_tree_01 (twig_diff + twig_alpha) -> https://polyhaven.com/a/fir_tree_01
+- shrub_02 (Diffuse + Alpha) -> https://polyhaven.com/a/shrub_02
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)

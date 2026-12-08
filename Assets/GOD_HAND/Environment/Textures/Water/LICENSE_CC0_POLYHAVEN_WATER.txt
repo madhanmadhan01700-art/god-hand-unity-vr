@@ -1,0 +1,8 @@
+﻿PolyHaven CC0 1.0 Universal Assets (Public Domain)
+Source: https://polyhaven.com/
+Assets used in Stage 3 (1K compressed for Meta Quest 2 URP):
+- river_small_rocks (Diffuse, NormalGL) -> https://polyhaven.com/a/river_small_rocks
+- mossy_rock (Diffuse, NormalGL) -> https://polyhaven.com/a/mossy_rock
+- fern_02 (Diffuse + Alpha packed into fern_fronds_atlas_512.png) -> https://polyhaven.com/a/fern_02
+- water_ripples_normal_256.png (seamless periodic multi-wave normal map generated for GOD HAND 2.0)
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GodHandMountainCliff
+  m_Shader: {fileID: 4800000, guid: 4ac4fa90f16089545b5f896c34e02826, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CliffAlbedo:
+        m_Texture: {fileID: 2800000, guid: 6f931a55857ac834797862a537080d8e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CliffNormal:
+        m_Texture: {fileID: 2800000, guid: c2f12c1a8a9b00049ad67f315b580b5c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SlopeAlbedo:
+        m_Texture: {fileID: 2800000, guid: cfd7b8290cd3cca48a377d0fe7c2d485, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SlopeNormal:
+        m_Texture: {fileID: 2800000, guid: 13a67d2b83974de4eb429e8b6e8902de, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SnowAlbedo:
+        m_Texture: {fileID: 2800000, guid: 86ada8326fa73c24a85e132d0fbb996a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SnowNormal:
+        m_Texture: {fileID: 2800000, guid: 2077de051d971844d9741b11009108e8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CliffScale: 0.085
+    - _FoothillDarken: 0.28
+    - _GullyAO: 0.42
+    - _NormalStrength: 1.05
+    - _SlopeScale: 0.11
+    - _SnowBlend: 0.13
+    - _SnowLine: 0.59
+    - _SnowScale: 0.16
+    m_Colors:
+    - _CliffTint: {r: 0.76, g: 0.77, b: 0.8, a: 1}
+    - _SlopeTint: {r: 0.86, g: 0.84, b: 0.8, a: 1}
+    - _SnowTint: {r: 0.95, g: 0.97, b: 1, a: 1}
+  m_BuildTextureStacks: []

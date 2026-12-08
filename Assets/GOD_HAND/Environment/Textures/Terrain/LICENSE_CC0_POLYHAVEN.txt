@@ -1,0 +1,9 @@
+﻿PolyHaven CC0 1.0 Universal Assets (Public Domain)
+Source: https://polyhaven.com/
+Assets used (1K resolution, modified/packed RGBA cutout for Meta Quest 2 URP):
+- leafy_grass (Diffuse, NormalGL) -> https://polyhaven.com/a/leafy_grass
+- sparse_grass (Diffuse, NormalGL) -> https://polyhaven.com/a/sparse_grass
+- brown_mud_leaves_01 (Diffuse, NormalGL) -> https://polyhaven.com/a/brown_mud_leaves_01
+- rocky_terrain_02 (Diffuse, NormalGL) -> https://polyhaven.com/a/rocky_terrain_02
+- grass_medium_02 (Diffuse + Alpha packed into grass_blades_atlas_512.png) -> https://polyhaven.com/a/grass_medium_02
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)

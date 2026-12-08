@@ -1,0 +1,7 @@
+﻿PolyHaven CC0 1.0 Universal Assets (Public Domain)
+Source: https://polyhaven.com/
+Assets used in Stage 4 (1K compressed for Meta Quest 2 URP):
+- cliff_side (Diffuse, NormalGL) -> https://polyhaven.com/a/cliff_side
+- rock_face_03 (Diffuse, NormalGL) -> https://polyhaven.com/a/rock_face_03
+- snow_02 (Diffuse, NormalGL) -> https://polyhaven.com/a/snow_02
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
